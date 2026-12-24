@@ -1,0 +1,20 @@
+/** Colours shared by props and characters all over the world. */
+export const PALETTE = {
+  wood: '#a5694a',
+  dark: '#5b3a4b',
+  cream: '#f7e6c8',
+  red: '#d8513f',
+  teal: '#2c8c8c',
+  gold: '#f2b03d',
+  navy: '#2d3568',
+  stone: '#b8a6b4',
+  darkStone: '#8f7f96',
+  iron: '#4d3f5c',
+  leaf: '#3f8a63',
+  lightLeaf: '#5ca56a',
+  white: '#fff7e8',
+  ink: '#2a1a35',
+  ember: '#ff8a3c',
+  flame: '#ffe28a',
+  foam: '#fffaf0',
+} as const;
